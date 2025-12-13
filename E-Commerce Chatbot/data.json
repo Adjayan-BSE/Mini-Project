@@ -1,0 +1,13 @@
+{
+  "general_policy": "RETURN POLICY: Items can be returned within 30 days if unused. SHIPPING: Free shipping on orders over $50. Standard shipping takes 3-5 business days. CONTACT: +94 77 123 4567.",
+  "products": [
+    {"name": "ProLaptop Z1", "price": "$1200", "desc": "High performance for gaming, 16GB RAM"},
+    {"name": "SmartWatch S", "price": "$150", "desc": "Health tracking, GPS, Waterproof"},
+    {"name": "Wireless Buds", "price": "$45", "desc": "Noise cancelling, 20hr battery"}
+  ],
+  "orders": {
+    "ORD-101": {"status": "Shipped", "delivery_date": "2025-11-30", "items": "ProLaptop Z1"},
+    "ORD-102": {"status": "Processing", "delivery_date": "TBD", "items": "Wireless Buds"},
+    "ORD-103": {"status": "Delivered", "delivery_date": "2025-11-10", "items": "SmartWatch S"}
+  }
+}
